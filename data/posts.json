@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "Hello World",
+    "excerpt": "Welcome to my new blog built with Next.js and Tailwind CSS.",
+    "content": "<h2>Welcome</h2><p>This is my first post on this new blog. It is built using <strong>Next.js</strong> and <strong>Tailwind CSS</strong>.</p><p>I am using the <code>@tailwindcss/typography</code> plugin to style this content beautifully.</p><ul><li>Minimalist design</li><li>Fast performance</li><li>Easy to maintain</li></ul>",
+    "date": "2023-10-01"
+  },
+  {
+    "slug": "nextjs-features",
+    "title": "Next.js Features",
+    "excerpt": "Exploring the cool features of Next.js App Router.",
+    "content": "<h2>App Router</h2><p>The App Router in Next.js is a paradigm shift. It allows for:</p><ol><li>Server Components by default</li><li>Nested Layouts</li><li>Simplified Data Fetching</li></ol><p>It makes building complex applications much easier.</p>",
+    "date": "2023-10-05"
+  },
+  {
+    "slug": "tailwindcss-tips",
+    "title": "Tailwind CSS Tips",
+    "excerpt": "How to use Tailwind CSS effectively in your projects.",
+    "content": "<h2>Utility-First</h2><p>Tailwind CSS is a utility-first CSS framework. This means you can build designs directly in your markup.</p><blockquote>\"Best practices\" don't actually work. - Adam Wathan</blockquote><p>Give it a try and you will see how fast you can build UIs.</p>",
+    "date": "2023-10-10"
+  },
+  {
+    "title": "Este es mi primerpost",
+    "slug": "primer-post",
+    "excerpt": "hola hola",
+    "content": "<p>Este es un parrafo del blog</p>",
+    "date": "2025-12-04"
+  }
+]
